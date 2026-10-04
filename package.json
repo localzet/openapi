@@ -1,0 +1,17 @@
+{
+  "name": "openapi-suite",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "viewer",
+    "editor",
+    "ui",
+    "core"
+  ],
+  "scripts": {
+    "dev": "pnpm -w -r dev",
+    "build": "pnpm -w -r build",
+    "test": "pnpm -w -r test",
+    "lint": "pnpm -w -r lint"
+  }
+}
